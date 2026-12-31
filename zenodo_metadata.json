@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Exact Memory–Query Tradeoffs for Adaptive Coordinate Recovery in the Boolean Cube",
+    "creators": [
+      {
+        "name": "Alanazi, Abdullah",
+        "affiliation": "Independent Researcher"
+      }
+    ],
+    "version": "v0.4",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-12-31",
+    "keywords": [
+      "adaptive probe complexity",
+      "Boolean cube",
+      "memory-query tradeoffs",
+      "covering codes",
+      "Hamming codes",
+      "teaching dimension",
+      "extremal combinatorics",
+      "SAT verification",
+      "RAD11-WM"
+    ],
+    "description": "<p>We study deterministic sketches of binary strings that permit exact recovery of any subsequently specified set of $H$ coordinates using at most $q$ adaptive probes to the original string. We derive exact sketch lengths for $(H,q)=(3,2)$ and for $H\\ge 2^q$, using trace bounds and a partition obtained by transforming perfect Hamming balls into threshold chains. For $(H,q)=(4,3)$ we give a computer-assisted determination at dimension seven (Z3 UNSAT, without an externally checked DRAT certificate) and bounds $34\\le B^*(41,4,3)\\le35$. We derive necessary constraints on saturated traces, decision-tree roots and teaching certificates for hypothetical 128-point classes. The dimension-41 gap remains unresolved.</p><p>Computational limitation: the dimension-seven result relies on recorded Z3 UNSAT, not an independently checked DRAT/LRAT proof. The dimension-41 gap remains open. The historical evidence archives are not included; no proprietary Rashdan engine source is deposited.</p><p>Deposit file SHA-256:</p><table><thead><tr><th>File</th><th>SHA-256</th></tr></thead><tbody><tr><td>main.pdf</td><td>10eb372a7b14737eb9028c7c3d11e0e7edb87452a28361d9f449905cdc538c1b</td></tr><tr><td>case_d_clean.cnf</td><td>32f5ce21cb03ef51da8d5636d8e75e0833ad18d75e93d433f56940b528d4e3a8</td></tr><tr><td>RAD11-WM_v0.4_archive.zip</td><td>aa95e8b25863c5b398a226d1726f7ac2269bac4e984b245fad3564122c0af630</td></tr><tr><td>README.md</td><td>4f089adf0b032e79b8c22a9911475b629928a7a7472d2179356deff1b075f30d</td></tr></tbody></table><p>Historical evidence SHA-256 (not bundled):</p><table><thead><tr><th>File</th><th>SHA-256</th></tr></thead><tbody><tr><td>RAD11-WM_cycle26_evidence.zip</td><td>12d1a6f4ce26aeca9353af7ab1f50656bb0a6312115a4190708b3aab94718079</td></tr><tr><td>RAD11-WM_cycle27_evidence.zip</td><td>df9b8adb6629bdc3ad5d1bd8b7e62aa24d1b21e080877ab405f54251be875fcc</td></tr><tr><td>RAD11-WM_cycle28_evidence.zip</td><td>5f32a0a5566407399a0ad464b15bdb097fe5ef03bda94fc28ac266c7b028c773</td></tr><tr><td>RAD11-WM_cycle29_evidence.zip</td><td>e9c41773ed46447f3dfc09a83c5f1478b79eb091c5748f7d04a7ea6c43ef4228</td></tr><tr><td>RAD11-WM_cycle30_evidence.zip</td><td>198a7a08006881fb955134d90129cd25d314e8a6b57c6d4a2735f64b62879320</td></tr><tr><td>RAD11-WM_cycle31_evidence.zip</td><td>3b87b1cbcd66f43eecf7ea59cd7116be6b0198dda23775d029437c43bc35c0e1</td></tr><tr><td>RAD11-WM_cycles01-25_backup.zip</td><td>1507999d9e84181905d82aa9360fddec2430ec68fc2d98f5d008b05a1126c01e</td></tr><tr><td>RAD11-WM_replay26-30.zip</td><td>61af9dd192a6fda204f007952a1e31649f3839cb5d25985560ffab9b86baf86a</td></tr><tr><td>RAD11-WM_replay_extension.zip</td><td>c92c245ce2e6aec95b63915dd6c90fc2c58bba596822847ec52d492631a443e4</td></tr></tbody></table>",
+    "access_right": "open"
+  }
+}
